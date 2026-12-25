@@ -1,7 +1,7 @@
 <h1 align="center">Sonic</h1>
 
 <p align="center">
-  Organizer of <strong>Sonic Fortnite prize customs</strong><br>
+  Fortnite <strong>custom</strong> tournaments<br>
   Maintainer of <strong>FairPlay Scanner</strong>
 </p>
 
@@ -14,7 +14,7 @@
 
 ### FairPlay Scanner
 
-Defensive anti-cheating triage for supervised Fortnite prize customs.
+Defensive anti-cheating triage for supervised Fortnite customs.
 FairPlay is being calibrated for supervised, human-reviewed checks when a
 player is flagged. It focuses on specific evidence, declared coverage,
 false-positive control, privacy, and clear limits.
