@@ -37,4 +37,4 @@ false-positive control, privacy, and clear limits.
 ---
 
 Independent project. Not affiliated with or endorsed by Epic Games, Fortnite,
-Discord, or Anthropic.
+Discord.
